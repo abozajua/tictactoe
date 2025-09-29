@@ -1,0 +1,36 @@
+tictactoe README
+
+OVERVIEW:
+       My tictactoe has 7 classes: App, ticTacToeGame, Player, CS15TicTacToeBoard,
+       CS15TicTacToeController, CS15TicTacToeFrame, and CS15TicTacToeSquare,
+       which interact in the following ways:
+           - App is a stencil class that contains the instance of the top-level class
+           and the start method.
+           - ticTacToeGame is a stencil class that implements the interface CS15TicTacToeGame.
+           Acts as the top-level class and takes CS15TicTacToeBoard and CS15TicTacToeController
+           instances and methods required for the game.
+           - Player is a stencil class that implements the interface CS15TicTacToePlayer.
+           Interacts with both the CS15TicTacToeBoard and CS15TicTacToeController.
+           - CS15TicTacToeBoard	is a support class that models a 3x3 tic tac toe board and
+           tracks the player's selected CS15TicTacToeSquares.
+           - CS15TicTacToeController is a support class that controls the tic tac toe game
+           and displays relevant game messages.
+           - CS15TicTacToeFrame is a support class that adds the game frame to the scene
+           and opening the tic tac toe application.
+           - CS15TicTacToeSquare is a support class that models one square of the
+           CS15TicTacToeBoard.
+
+
+DESIGN CHOICES:
+       Where did you use association? Why was this necessary?
+       I used association in the Player constructor. It was necessary to allow
+       players to communicate with the same board and the same controller.
+       This way they can play the same game.
+
+       Did you write any accessor or mutator methods? Where? Why was this necessary?
+       I wrote an accessor method in the Player class. It was necessary to make
+       the players' symbols available for the different methods.
+
+KNOWN BUGS: n/a
+
+HOURS SPENT: This project took me approximately 12 hours to complete.
